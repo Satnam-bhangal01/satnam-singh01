@@ -1,0 +1,1369 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    /* body{
+       background: linear-gradient(135deg,#F1F3F4,#E7EDF1,#F8F5EF);
+    }
+    #main{
+        height: 320px;
+        width: 205px;
+        background-color:#E1E8ED;
+        position: relative;
+        top: 10px;
+        left: 250px;
+        border: 1px solid #D5DEE5;
+    box-shadow: 0 18px 45px rgba(40, 56, 72, 0.12);
+    border-radius: 14px;   
+    }
+    #srch{
+        width: 150px;
+        height: 35px;
+        border-radius: 5px ;
+        border:  none;
+        position: absolute;
+        top: 30px;
+        left: 25px;
+        color: #283848;
+        background-color:#ffffff;
+    }
+    #btnAC{
+        position: absolute;
+        top: 90px;
+        left: 20px;
+        height: 32px;
+        width: 33px;
+        border: none;
+        border-radius: 5px;
+        color: #FFFFFF;
+        background-color: #B96F67;
+    }
+    #btnAC:hover{
+        position: absolute;
+        top: 90px;
+        left: 20px;
+        height: 32px;
+        width: 33px;
+        border: none;
+        border-radius: 5px;
+        color: #FFFFFF;
+        cursor: pointer;
+        background-color: #B96F67;
+    }
+    #btnAC:active{
+        position: absolute;
+        top: 90px;
+        left: 20px;
+        height: 30px;
+        width: 32px;
+        border: none;
+        border-radius: 5px;
+       color: #FFFFFF;
+        cursor: pointer;
+         background-color: #B96F67;
+    }
+
+    #btnDE{
+        position: absolute;
+        top: 90px;
+        left: 65px;
+        height: 32px;
+        width: 33px;
+        border: none;
+        border-radius: 5px;
+        color: #FFFFFF;
+        background-color: #70869A;
+    }
+    #btnDE:hover{
+        position: absolute;
+        top: 90px;
+        left: 65px;
+        height: 32px;
+        width: 33px;
+        border: none;
+        border-radius: 5px;
+        color: #FFFFFF;
+        cursor: pointer;
+       background-color: #70869A;
+    }
+    #btnDE:active{
+        position: absolute;
+        top: 90px;
+        left: 65px;
+        height: 30px;
+        width: 31px;
+        border: none;
+        border-radius: 5px;
+        color: #FFFFFF;
+        background-color: #70869A;
+    }
+    #btnDot{
+        position: absolute;
+        top: 90px;
+        left: 110px;
+        height: 32px;
+        width: 33px;
+        border: none;
+        border-radius: 5px;
+        color: #283848;
+         background-color: #ffffff;
+    }
+    #btnDot:hover{
+        position: absolute;
+        top: 90px;
+        left: 110px;
+        height: 32px;
+        width: 33px;
+        border: none;
+        border-radius: 5px;
+        color: #283848;
+        cursor: pointer;
+        background-color: #ffffff;
+    }
+    #btnDot:active{
+        position: absolute;
+        top: 90px;
+        left: 110px;
+        height: 30px;
+        width: 31px;
+        border: none;
+        border-radius: 5px;
+        color: #283848;
+        background-color: #ffffff;
+    }
+    #btnDivide{
+        position: absolute;
+        top: 90px;
+        left: 155px;
+        height: 32px;
+        width: 33px;
+        border: none;
+        border-radius: 5px;
+        color: #FFFFFF;
+        background-color: #527D8B;
+    }
+    #btnDivide:hover{
+        position: absolute;
+        top: 90px;
+        left: 155px;
+        height: 32px;
+        width: 33px;
+        border: none;
+        border-radius: 5px;
+         color: #FFFFFF;
+        cursor: pointer;
+       background-color: #527D8B;
+    }
+    #btnDivide:active{
+        position: absolute;
+        top: 90px;
+        left: 155px;
+        height: 30px;
+        width: 31px;
+        border: none;
+        border-radius: 5px;
+         color: #FFFFFF;
+       background-color: #527D8B;
+    }
+     #btn7{
+        position: absolute;
+        top: 130px;
+        left: 20px;
+        height: 32px;
+        width: 33px;
+        border: none;
+        border-radius: 5px;
+        background-color: #FFFFFF;
+        color: #283848;
+    }
+    #btn7:hover{
+        position: absolute;
+        top: 130px;
+        left: 20px;
+        height: 32px;
+        width: 33px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+         background-color: #FFFFFF;
+         color: #283848;
+    }
+    #btn7:active{
+        position: absolute;
+        top: 130px;
+        left: 20px;
+        height: 30px;
+        width: 31px;
+        border: none;
+        border-radius: 5px;
+         background-color: #FFFFFF;
+         color: #283848;
+    }
+    #btn8{
+        position: absolute;
+        top: 130px;
+        left: 65px;
+        height: 32px;
+        width: 33px;
+        border: none;
+        border-radius: 5px;
+         background-color: #FFFFFF;
+         color: #283848;
+    }
+    #btn8:hover{
+        position: absolute;
+        top: 130px;
+        left: 65px;
+        height: 32px;
+        width: 33px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+         background-color: #FFFFFF;
+         color: #283848;
+    }
+    #btn8:active{
+        position: absolute;
+        top: 130px;
+        left: 65px;
+        height: 30px;
+        width: 31px;
+        border: none;
+        border-radius: 5px;
+         background-color: #FFFFFF;
+         color: #283848;
+    }
+    #btn9{
+        position: absolute;
+        top: 130px;
+        left: 110px;
+        height: 32px;
+        width: 33px;
+        border: none;
+        border-radius: 5px;
+         background-color: #FFFFFF;
+         color: #283848;
+    }
+    #btn9:hover{
+        position: absolute;
+        top: 130px;
+        left: 110px;
+        height: 32px;
+        width: 33px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        background-color: #FFFFFF;
+        color: #283848;
+
+    }
+    #btn9:active{
+        position: absolute;
+        top: 130px;
+        left: 110px;
+        height: 30px;
+        width: 31px;
+        border: none;
+        border-radius: 5px;
+        background-color: #FFFFFF;
+        color: #283848;
+    }
+    #btnMulti{
+        position: absolute;
+        top: 130px;
+        left: 155px;
+        height: 32px;
+        width: 33px;
+        border: none;
+        border-radius: 5px;
+         color: #FFFFFF;
+        background-color: #527D8B;
+    }
+    #btnMulti:hover{
+        position: absolute;
+        top: 130px;
+        left: 155px;
+        height: 32px;
+        width: 33px;
+        border: none;
+        border-radius: 5px;
+        color: #FFFFFF;
+        cursor: pointer;
+        background-color: #527D8B;
+    }
+    #btnMulti:active{
+        position: absolute;
+        top: 130px;
+        left: 155px;
+        height: 30px;
+        width: 31px;
+        border: none;
+        border-radius: 5px;
+         color: #FFFFFF;
+       background-color: #527D8B;
+
+    }
+    #btn4{
+        position: absolute;
+        top: 170px;
+        left: 20px;
+        height: 32px;
+        width: 33px;
+        border: none;
+        border-radius: 5px;
+         background-color: #FFFFFF;
+         color: #283848;
+    }
+     #btn4:hover{
+        position: absolute;
+        top: 170px;
+        left: 20px;
+        height: 32px;
+        width: 33px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        background-color: #FFFFFF;
+        color: #283848;
+    }
+     #btn4:active{
+        position: absolute;
+        top: 170px;
+        left: 20px;
+        height: 30px;
+        width: 31px;
+        border: none;
+        border-radius: 5px;
+        background-color: #FFFFFF;
+        color: #283848;
+    }
+    #btn5{
+        position: absolute;
+        top: 170px;
+        left: 65px;
+        height: 32px;
+        width: 33px;
+        border: none;
+        border-radius: 5px;
+         background-color: #FFFFFF;
+         color: #283848;
+    }
+    #btn5:hover{
+        position: absolute;
+        top: 170px;
+        left: 65px;
+        height: 32px;
+        width: 33px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+         background-color: #FFFFFF;
+         color: #283848;
+    }
+    #btn5:active{
+        position: absolute;
+        top: 170px;
+        left: 65px;
+        height: 30px;
+        width: 31px;
+        border: none;
+        border-radius: 5px;
+         background-color: #FFFFFF;
+         color: #283848;
+    }
+    #btn6{
+        position: absolute;
+        top: 170px;
+        left: 110px;
+        height: 32px;
+        width: 33px;
+        border: none;
+        border-radius: 5px;
+         background-color: #FFFFFF;
+         color: #283848;
+    }
+         
+    #btn6:hover{
+        position: absolute;
+        top: 170px;
+        left: 110px;
+        height: 32px;
+        width: 33px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        background-color: #FFFFFF;
+        color: #283848;
+    }
+    #btn6:active{
+        position: absolute;
+        top: 170px;
+        left: 110px;
+        height: 30px;
+        width: 31px;
+        border: none;
+        border-radius: 5px;
+         background-color: #FFFFFF;
+         color: #283848;
+    }
+    #btnSub{
+        position: absolute;
+        top: 170px;
+        left: 155px;
+        height: 32px;
+        width: 33px;
+        border: none;
+        border-radius: 5px;
+        color: #FFFFFF;
+       background-color: #527D8B;
+    }
+     #btnSub:hover{
+        position: absolute;
+        top: 170px;
+        left: 155px;
+        height: 32px;
+        width: 33px;
+        border: none;
+        border-radius: 5px;
+         color: #FFFFFF;
+        cursor: pointer;
+        background-color: #527D8B;
+    }
+     #btnSub:active{
+        position: absolute;
+        top: 170px;
+        left: 155px;
+        height: 30px;
+        width: 31px;
+        border: none;
+        border-radius: 5px;
+         color: #FFFFFF;
+        background-color: #527D8B;
+
+    }
+    #btn1{
+        position: absolute;
+        top: 210px;
+        left: 20px;
+        height: 32px;
+        width: 30px;
+        border: none;
+        border-radius: 5px;
+        background-color: #FFFFFF;
+        color: #283848;
+    }
+    #btn1:hover{
+        position: absolute;
+        top: 210px;
+        left: 20px;
+        height: 32px;
+        width: 30px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        background-color: #FFFFFF;
+        color: #283848;
+    }
+    #btn1:active{
+        position: absolute;
+        top: 210px;
+        left: 20px;
+        height: 30px;
+        width: 31px;
+        border: none;
+        border-radius: 5px;
+        background-color: #FFFFFF;
+        color: #283848;
+    }
+    #btn2{
+        position: absolute;
+        top: 210px;
+        left: 65px;
+        height: 32px;
+        width: 33px;
+        border: none;
+        border-radius: 5px;
+         background-color: #FFFFFF;
+         color: #283848;
+    }
+    #btn2:hover{
+        position: absolute;
+        top: 210px;
+        left: 65px;
+        height: 32px;
+        width: 33px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+       background-color: #FFFFFF;
+       color: #283848;
+    }
+    #btn2:active{
+        position: absolute;
+        top: 210px;
+        left: 65px;
+        height: 30px;
+        width: 31px;
+        border: none;
+        border-radius: 5px;
+         background-color: #FFFFFF;
+         color: #283848;
+    }
+    #btn3{
+        position: absolute;
+        top: 210px;
+        left: 110px;
+        height: 32px;
+        width: 33px;
+        border: none;
+        border-radius: 5px;
+         background-color: #FFFFFF;
+         color: #283848;
+    }
+     #btn3:hover{
+        position: absolute;
+        top: 210px;
+        left: 110px;
+        height: 32px;
+        width: 33px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        background-color: #FFFFFF;
+        color: #283848;
+    }
+     #btn3:active{
+        position: absolute;
+        top: 210px;
+        left: 110px;
+        height: 30px;
+        width: 31px;
+        border: none;
+        border-radius: 5px;
+         background-color: #FFFFFF;
+         color: #283848;
+     }
+    #btnPlus{
+        position: absolute;
+        top: 210px;
+        left: 155px;
+        height: 32px;
+        width: 33px;
+        border: none;
+        border-radius: 5px;
+        color: #FFFFFF;
+        background-color: #527D8B;
+    }
+    #btnPlus:hover{
+        position: absolute;
+        top: 210px;
+        left: 155px;
+        height: 32px;
+        width: 33px;
+        border: none;
+        border-radius: 5px;
+         color: #FFFFFF;
+        cursor: pointer;
+       background-color: #527D8B;
+    }
+    #btnPlus:active{
+        position: absolute;
+        top: 210px;
+        left: 155px;
+        height: 30px;
+        width: 31px;
+        border: none;
+        border-radius: 5px;
+        color: #FFFFFF;
+        background-color: #527D8B;
+
+    }
+    #btn00{
+        position: absolute;
+        top: 250px;
+        left: 20px;
+        height: 32px;
+        width: 33px;
+        border: none;
+        border-radius: 5px;
+        background-color: #FFFFFF;
+        color: #283848;
+    }
+    #btn00:hover{
+        position: absolute;
+        top: 250px;
+        left: 20px;
+        height: 32px;
+        width: 33px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+         background-color: #FFFFFF;
+         color: #283848;
+    }
+    #btn00:active{
+        position: absolute;
+        top: 250px;
+        left: 20px;
+        height: 30px;
+        width: 31px;
+        border: none;
+        border-radius: 5px;
+          background-color: #FFFFFF;
+          color: #283848;
+    }
+    #btn0{
+        position: absolute;
+        top: 250px;
+        left: 65px;
+        height: 32px;
+        width: 33px;
+        border: none;
+        border-radius: 5px;
+          background-color: #FFFFFF;
+          color: #283848;
+    }
+    #btn0:hover{
+        position: absolute;
+        top: 250px;
+        left: 65px;
+        height: 32px;
+        width: 33px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+          background-color: #FFFFFF;
+          color: #283848;
+    }
+    #btn0:active{
+        position: absolute;
+        top: 250px;
+        left: 65px;
+        height: 30px;
+        width: 31px;
+        border: none;
+        border-radius: 5px;
+         background-color: #FFFFFF;
+         color: #283848;
+    }
+    #btnEqual{
+        position: absolute;
+        top: 250px;
+        left: 110px;
+        height: 32px;
+        width: 78px;
+        border: none;
+        border-radius: 5px;
+        color: #283848;
+        background-color: #C69A59;
+    }
+    #btnEqual:hover{
+        position: absolute;
+        top: 250px;
+        left: 110px;
+        height: 32px;
+        width: 78px;
+        border: none;
+        border-radius: 5px;
+         color: #283848;
+        cursor: pointer;
+        background-color: #C69A59;
+    }
+    #btnEqual:active{
+        position: absolute;
+        top: 250px;
+        left: 110px;
+        height: 30px;
+        width: 76px;
+        border: none;
+        border-radius: 5px;
+         color: #283848;
+        background-color: #C69A59;  
+
+    } */
+
+
+    /* #dv {
+        display: flexbox;
+        gap: 20px;
+    } */
+</style>
+
+<body>
+
+
+
+
+
+
+    <!-- task 1 - Simple Arithmetic Calculator -->
+
+
+    <!-- <h2>Simple Arithmetic Calculator</h2><br>
+
+    <label>first number</label><br>
+    <input type="text" name="" id="num1"><br>
+    <label>second number</label><br>
+    <input type="text" name="" id="num2"><br><br>
+
+    <button onclick="add()">Add</button>
+    <button onclick="sub()">Subtract</button>
+    <button onclick="multi()">Multiply</button>
+    <button onclick="div()">Divide</button>
+
+    <h5>Result here :</h5> 
+    <p id="rsl"></p>  -->
+
+
+
+
+
+
+
+
+
+
+
+    <!-- task 2 - Value check (String , Number , Null) -->
+
+
+    <!-- <label>Enter value</label>
+    <input type="text" name="" id="check">
+
+    <button onclick="checkvalue()">check value</button>
+
+    <h5>Result here :</h5>
+
+    <p id="res"></p> -->
+
+
+
+
+
+
+
+
+
+    <!-- Task 3 - Small registration form  -->
+
+
+
+    <!-- <label>Name</label><br>
+     <input type="text" name="" id="name"><br>
+     <label>Password</label><br>
+     <input type="password" name="" id="password"><br>
+     <label>confirm Password</label><br>
+     <input type="password" name="" id="confirmpassword"><br><br>
+
+
+     <button onclick="submitform()">Submit</button>
+
+        <h4>result here :</h4>
+     <p id="pmatch"></p> -->
+
+
+
+
+
+
+
+
+         <!-- task 4 - Create a registration form using HTML, CSS, and JavaScript with the following fields: -->
+
+
+    <!-- <label>Name</label><br>
+     <input type="text" name="" id="names"><br>
+
+     <label>Age</label><br>
+     <input type="number" name="" id="Ages"><br>
+
+     <label>Phone number</label><br>
+     <input type="tel" name="" id="PhoneNumbers"><br>
+
+     <label>Email</label><br>
+     <input type="email" name="" id="Emails"><br>
+
+     <label>Password</label><br>
+     <input type="password" name="" id="passwords"><br>
+
+     <label>confirm Password</label><br>
+     <input type="password" name="" id="confirmpasswords"><br><br>
+
+
+
+     <button onclick="submitforms()">Submit</button>
+
+        <h4>result here :</h4>
+     <p id="pmatchs"></p> -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+          
+          <!-- task 5 - Create an image slider using HTML, CSS, and JavaScript.  -->
+
+
+    <!-- <img id="slider" src="./images/cars1.jpg" width="500px"><br><br>
+     
+
+     <button onclick="next()">Next</button>
+     <button onclick="previous()">Previous</button> -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+         <!-- task 6 -  Create a fully functional calculator using HTML, CSS, and JavaScript. -->
+
+
+    <!-- <div id="main">
+        <input type="text" name="" id="srch">
+        <input type="button" value="AC" id="btnAC" onclick="ac()">
+        <input type="button" value="DE" id="btnDE" onclick="de()">
+<input type="button" value="." id="btnDot" onclick="dot()">
+<input type="button" value="/" id="btnDivide" onclick="divd()">
+<input type="button" value="7" id="btn7" onclick="number7()">
+<input type="button" value="8" id="btn8" onclick="number8()">
+<input type="button" value="9" id="btn9" onclick="number9()">
+<input type="button" value="*" id="btnMulti" onclick="multi()">
+<input type="button" value="4" id="btn4" onclick="number4()">
+<input type="button" value="5" id="btn5" onclick="number5()">
+<input type="button" value="6" id="btn6" onclick="number6()">
+<input type="button" value="-" id="btnSub" onclick="sub()">
+<input type="button" value="1" id="btn1" onclick="number1()">
+<input type="button" value="2" id="btn2" onclick="number2()">
+<input type="button" value="3" id="btn3" onclick="number3()">
+<input type="button" value="+" id="btnPlus" onclick="add()">
+<input type="button" value="00" id="btn00" onclick="number00()">
+<input type="button" value="0" id="btn0" onclick="number0()">
+<input type="button" value="=" id="btnEqual" onclick="eql()">
+</div> -->
+
+
+
+
+     <!-- task 6 -  Create a fully functional calculator using HTML, CSS, and JavaScript 
+               without script tag. -->
+
+
+
+    <!-- <div id="main">
+        <input type="text" name="" id="srch">
+        <input type="button" value="AC" id="btnAC" onclick="srch.value = ' '">
+        <input type="button" value="DE" id="btnDE" onclick="srch.value = srch.value.slice(0 , -1)">
+<input type="button" value="." id="btnDot" onclick="srch.value += '.' ">
+<input type="button" value="/" id="btnDivide" onclick="srch.value += '/'">
+<input type="button" value="7" id="btn7" onclick="srch.value +='7'">
+<input type="button" value="8" id="btn8" onclick="srch.value +='8'">
+<input type="button" value="9" id="btn9" onclick="srch.value +='9'">
+<input type="button" value="*" id="btnMulti" onclick="srch.value +='*'">
+<input type="button" value="4" id="btn4" onclick="srch.value +='4'">
+<input type="button" value="5" id="btn5" onclick="srch.value +='5'">
+<input type="button" value="6" id="btn6" onclick="srch.value +='6'">
+<input type="button" value="-" id="btnSub" onclick="srch.value +='-'">
+<input type="button" value="1" id="btn1" onclick="srch.value +='1'">
+<input type="button" value="2" id="btn2" onclick="srch.value +='2'">
+<input type="button" value="3" id="btn3" onclick="srch.value +='3'">
+<input type="button" value="+" id="btnPlus" onclick="srch.value +='+'">
+<input type="button" value="00" id="btn00" onclick="srch.value +='00'">
+<input type="button" value="0" id="btn0" onclick="srch.value +='0'">
+<input type="button" value="=" id="btnEqual" onclick="srch.value = eval(srch.value)">
+</div> -->
+
+
+
+
+
+
+
+
+
+
+
+    <!-- task 7 - Create a YouTube video search bar using HTML, CSS, and JavaScript. -->
+
+
+     
+
+    <!-- <form action="https://www.youtube.com/results">
+    <input type="text" name="search_query">
+    <button>Go</button>
+
+ </form>     -->
+
+
+
+
+
+
+
+
+
+  
+
+
+
+     <!-- task 8 -Create a fully functional To-Do List where users can Add, Edit, and Delete tasks. -->
+
+<!-- 
+    <input type="text" name="" id="task">
+    <button onclick="add()">Add</button>
+    <ul id="todo">
+    </ul>
+    <p id="btn"></p> -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script>
+
+
+
+
+        <!-- task 1 - Simple Arithmetic Calculator Code-->
+
+        //   function add(){
+        //     first = document.getElementById("num1").value
+        //     second = document.getElementById("num2").value
+        //     if(first  &&  second){
+        //         result = Number(first) + Number(second)
+        //         r = document.getElementById("rsl")
+        //         r.innerHTML = result
+
+        //     }
+
+        //   }
+
+
+        //   function sub(){
+        //     first = document.getElementById("num1").value
+        //     second = document.getElementById("num2").value
+        //     if(first  &&  second){
+        //         result = Number(first) - Number(second)
+        //         r = document.getElementById("rsl")
+        //         r.innerHTML = result
+
+        //     }
+
+        //   }
+
+
+
+
+        //   function multi(){
+        //     first = document.getElementById("num1").value
+        //     second = document.getElementById("num2").value
+        //     if(first  &&  second){
+        //         result = Number(first) * Number(second)
+        //         r = document.getElementById("rsl")
+        //         r.innerHTML = result
+
+        //     }
+
+        //   }
+
+
+
+        //   function div(){
+        //     first = document.getElementById("num1").value
+        //     second = document.getElementById("num2").value
+        //     if(first  &&  second){
+        //         result = Number(first) / Number(second)
+        //         r = document.getElementById("rsl")
+        //         r.innerHTML = result
+
+        //  } 
+
+        //  }
+
+
+
+
+
+
+
+
+
+
+        <!-- task 2 - Value check String , Number , Null     code -->
+
+
+        //  function checkvalue(){
+        //     txt = document.getElementById("check").value
+        //      r = document.getElementById("res")
+        //      if(txt === ""){
+        //         r.innerHTML = "value is Null"
+
+        //     }
+        //     else if(txt == Number(txt)){
+        //         r.innerHTML= " value is Number "
+
+        //     }
+        //     else{
+        //         r.innerHTML = "value is String"
+        //     }
+        // } 
+
+
+
+
+
+
+
+
+
+        <!-- Task 3 - Small registration form Code -->
+
+
+        // function submitform(){
+        //     Name= document.getElementById("name").value
+        //     Password= document.getElementById("password").value
+        //     confirmpass = document.getElementById("confirmpassword").value
+        //     pmatch = document.getElementById("pmatch")
+
+        //     if(Name == ""  &&  Password == ""   &&   confirmpass ==  ""){
+        //         pmatch.innerHTML = "Please fill the form"
+        //     }
+        //     else if(Name == ""){
+        //         pmatch.innerHTML = "Enter your Name"
+        //     }
+        //     else if(Password == ""){
+        //         pmatch.innerHTML = "Enter the password "
+        //     }
+        //     else if(confirmpass == ""){
+        //         pmatch.innerHTML = "Enter the Confirm password "
+        //     }
+
+        //     else if(Password == confirmpass){
+        //         pmatch.innerHTML = "Password Matched"
+        //     }
+        //     else{
+        //         pmatch.innerHTML = "Password does not match !"
+        //     }
+
+        // }
+
+
+
+
+
+
+
+
+
+
+
+
+        //   task 4 - Create a registration form using HTML, CSS, and JavaScript with the following fields:
+
+
+
+
+        // function submitforms(){
+        //     Name= document.getElementById("names").value
+        //     age= document.getElementById("Ages").value
+        //     phn= document.getElementById("PhoneNumbers").value
+        //     email= document.getElementById("Emails").value
+        //     Password= document.getElementById("passwords").value
+        //     confirmpass = document.getElementById("confirmpasswords").value
+        //     pmatch = document.getElementById("pmatchs")
+
+        //     if(Name == ""  && age == "" && phn == "" && email == "" &&  Password == ""   &&   confirmpass ==  ""){
+        //         pmatch.innerHTML = "Please fill the form"
+        //     }
+        //     else if(Name == ""){
+        //         pmatch.innerHTML = "Enter your Name"
+        //     }
+        //     else if(age == ""){
+        //         pmatch.innerHTML = "Enter your Age"
+        //     }
+        //     else if(age <= 0){
+        //      pmatch.innerHTML = "Enter a valid Age"
+        //     }
+        //     else if(phn == ""){
+        //         pmatch.innerHTML = "Enter your Phone Number"
+        //     }
+        //     else if(phn.length != 10){
+        //         pmatch.innerHTML = "Enter a valid 10 digit phone number"
+        //     }
+        //     else if(email == ""){
+        //         pmatch.innerHTML = "Enter your Email"
+        //     }
+        //     else if(email.includes  ("@") == false  ||  email.includes  (".") == false){
+        //         pmatch.innerHTML = "Enter a valid Email"
+        //     }
+        //     else if(Password == ""){
+        //         pmatch.innerHTML = "Enter the password "
+        //     }
+        //     else if(confirmpass == ""){
+        //         pmatch.innerHTML = "Enter the Confirm password "
+        //     }
+        //     else if( Password != confirmpass){
+        //         pmatch.innerHTML = "Password does not match !"
+        //     }
+
+        //     else if(Name && age && phn && email && Password && confirmpass){
+        //         pmatch.innerHTML = "Form Submitted Successfully &#9787;"
+        //     }
+
+        // }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        //    task 5  - Create an image slider using HTML, CSS, and JavaScript. 
+
+
+
+        // images = ["./images/cars1.jpg", "./images/discipline.jpg", "./images/coding1.jpg"]
+        // index = 0
+        // function next() {
+        //     index = index + 1
+        //     if (index == images.length) {
+        //         index = 0
+        //     }
+        //     document.getElementById("slider").src = images[index]
+        // }
+        // function previous() {
+        //     index = index - 1
+        //     if (index < 0) {
+        //         index = images.length - 1
+        //     }
+        //     document.getElementById("slider").src = images[index]
+        // }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        //   task 6 -  Create a fully functional calculator using HTML, CSS, and JavaScript.
+
+
+
+         //    function number1(){
+        //     one = document.getElementById("srch")
+        //     one.value = one.value + "1"
+        //    }
+        //    function number2(){
+        //     two = document.getElementById("srch")
+        //     two.value = two.value + "2"
+        //    }
+        //    function number3(){
+        //     three = document.getElementById("srch")
+        //     three.value = three.value + "3"
+        //    }
+        //    function number4(){
+        //     four = document.getElementById("srch")
+        //     four.value = four.value + "4"
+        //    }
+        //    function number5(){
+        //     five = document.getElementById("srch")
+        //     five.value = five.value + "5"
+        //    }
+        //    function number6(){
+        //     six = document.getElementById("srch")
+        //     six.value = six.value + "6"
+        //    }
+        //    function number7(){
+        //     seven = document.getElementById("srch")
+        //     seven.value = seven.value + "7"
+        //    }
+        //    function number8(){
+        //     eight = document.getElementById("srch")
+        //     eight.value = eight.value + "8"
+        //    }
+        //    function number9(){
+        //     nine = document.getElementById("srch")
+        //     nine.value = nine.value + "9"
+        //    }
+        //    function number00(){
+        //     zero2 = document.getElementById("srch")
+        //     zero2.value = zero2.value + "00"
+        //    }
+        //    function number0(){
+        //     zero = document.getElementById("srch")
+        //     zero.value = zero.value + "0"
+        //    }
+        //    function ac(){
+        //     clear = document.getElementById("srch")
+        //     clear.value = ""
+        //    }
+        //    function de(){
+        //     del = document.getElementById("srch")
+        //     del.value = del.value.slice(0 , -1)
+        //    }
+        //    function dot(){
+        //     dott = document.getElementById("srch")
+        //     dott.value = dott.value + "."
+        //    }
+        //    function add(){
+        //     plus = document.getElementById("srch")
+        //     plus.value = plus.value +"+"
+        //    }
+        //    function sub(){
+        //     minus = document.getElementById("srch")
+        //     minus.value = minus.value +"-"
+        //    }
+        //    function multi(){
+        //     multiply = document.getElementById("srch")
+        //     multiply.value = multiply.value +"*"
+        //    }
+        //    function divd(){
+        //     divide = document.getElementById("srch")
+        //     divide.value = divide.value +"/"
+        //    }
+        //    function eql(){
+        //     equal = document.getElementById("srch")
+        //     equal.value = eval(equal.value)
+        //    }
+
+
+
+
+
+
+
+
+
+
+
+
+        // task 7 - upr html me complete hogya hai sir 
+
+
+
+
+
+
+
+
+
+
+
+          
+
+        //   task 8 -  Create a fully functional To-Do List where users can Add, Edit, and Delete tasks.
+
+        // let editingItem = null
+
+        // function add() {
+        //     const input = document.getElementById("task")
+        //     const task = input.value.trim()
+
+        //     if (task === "") {
+        //         return
+        //     }
+
+        //     if (editingItem !== null) {
+        //         editingItem.textNode.textContent = task;
+        //         editingItem = null;
+        //         input.value = "";
+        //         return;
+        //     }
+
+
+        //     const list = document.createElement("li");
+        //     const taskText = document.createTextNode(task);
+
+        //     list.appendChild(taskText);
+
+
+        //     const btn = document.createElement("button");
+        //     btn.textContent = "✎"
+
+        //     btn.onclick = function () {
+        //         input.value = taskText.textContent;
+
+        //         editingItem = {
+        //             list: list,
+        //             textNode: taskText
+        //         };
+
+        //         input.focus();
+        //     };
+
+        //     list.appendChild(btn);
+
+        //     // Delete button
+        //     const btn2 = document.createElement("button");
+        //     btn2.textContent = "🗑";
+
+        //     btn2.onclick = function () {
+        //         if (editingItem !== null && editingItem.list === list) {
+        //             editingItem = null;
+        //             input.value = "";
+        //         }
+
+        //         list.remove();
+        //     };
+
+        //     list.appendChild(btn2);
+
+        //     document.getElementById("todo").appendChild(list);
+
+        //     input.value = "";
+        // }
+    </script>
+
+</body>
+
+</html>
